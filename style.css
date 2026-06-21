@@ -1,0 +1,29 @@
+ .testimonial_area {
+     animation-name: shadow_2;
+     animation-timeline: view();
+ }
+ 
+ @keyframes shadow_2 {
+     0% {
+         transform: translateX(-300px);
+     }
+     100% {
+         opacity: 1;
+         transform: translateX(0px);
+     }
+ }
+ 
+ .services {
+     animation-name: shadow_2;
+     animation-timeline: view();
+ }
+ 
+ @keyframes shadow_2 {
+     0% {
+         transform: translateX(300px);
+     }
+     100% {
+         opacity: 1;
+         transform: translateX(0px);
+     }
+ }

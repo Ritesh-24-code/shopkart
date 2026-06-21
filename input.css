@@ -1,0 +1,319 @@
+                    @import "tailwindcss";
+                    html {
+                        font-family: "Poppins", sans-serif;
+                        overscroll-behavior: contain;
+                        zoom: 85%;
+                    }
+                    
+                    * {
+                        font-family: "poppins";
+                    }
+                    
+                    .navbar span {
+                        text-decoration: white underline;
+                        transition: all ease-in-out .2s;
+                        -webkit-transition: all ease-in-out .2s;
+                        -moz-transition: all ease-in-out .2s;
+                        -ms-transition: all ease-in-out .2s;
+                        -o-transition: all ease-in-out .2s;
+                        text-underline-offset: 7px;
+                    }
+                    
+                    .navbar span:hover {
+                        text-decoration: 2px #ffd230 underline;
+                        text-underline-offset: 15px;
+                        transition: all ease-in-out .2s;
+                        -webkit-transition: all ease-in-out .2s;
+                        -moz-transition: all ease-in-out .2s;
+                        -ms-transition: all ease-in-out .2s;
+                        -o-transition: all ease-in-out .2s;
+                    }
+                    
+                    .all_parent_fours {
+                        min-width: 100%;
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                    }
+                    
+                    .all_fours {
+                        max-width: 80vw;
+                    }
+                    
+                    .banner_image {
+                        width: 80vw;
+                        height: 35vh;
+                        object-fit: cover;
+                        border-radius: 15px;
+                        padding: 15px;
+                    }
+                    
+                    .banner_info {
+                        font-weight: 900;
+                        word-spacing: 5px;
+                        letter-spacing: 5px;
+                        line-height: 1.2;
+                    }
+                    
+                    .person_icon {
+                        font-size: 20px;
+                        color: black;
+                    }
+                    
+                    .frock_img,
+                    .parent_frock {
+                        border-radius: 10px;
+                        /* border: solid 1px gray; */
+                        -webkit-border-radius: 10px;
+                        -moz-border-radius: 10px;
+                        -ms-border-radius: 10px;
+                        -o-border-radius: 10px;
+                    }
+                    
+                    .img_option {
+                        max-width: 85vw;
+                        margin: 0 auto;
+                        overflow: scroll;
+                        scrollbar-color: white white;
+                        scrollbar-width: thin;
+                    }
+                    
+                    .img_option:hover {
+                        scrollbar-color: lightgray white;
+                        scrollbar-width: thin;
+                    }
+                    
+                    .article_categories {
+                        cursor: pointer;
+                    }
+                    
+                    .t-shirt {
+                        width: 350px;
+                        height: 100px;
+                        color: #ffb900;
+                    }
+                    
+                    .best_pro {
+                        width: 335px;
+                        height: 100px;
+                    }
+                    
+                    .plus_cos {
+                        transform: translateX(165px);
+                        -webkit-transform: translateX(165px);
+                        -moz-transform: translateX(165px);
+                        -ms-transform: translateX(165px);
+                        -o-transform: translateX(165px);
+                    }
+                    
+                    .deal_products {
+                        max-width: 70vw
+                    }
+                    
+                    .banner_int_info {
+                        position: absolute;
+                        top: 50%;
+                        right: 0%;
+                        transform: translate(-50%, -50%);
+                        -webkit-transform: translate(-50%, -50%);
+                        -moz-transform: translate(-50%, -50%);
+                        -ms-transform: translate(-50%, -50%);
+                        -o-transform: translate(-50%, -50%);
+                        box-sizing: border-box;
+                    }
+                    
+                    .ship {
+                        font-size: 45px;
+                    }
+                    
+                    @-webkit-keyframes rollIn {
+                        0% {
+                            opacity: 0;
+                            -webkit-transform: translate3d(-100%, 0, 0) rotate(-120deg);
+                            transform: translate3d(-100%, 0, 0) rotate(-120deg)
+                        }
+                        to {
+                            opacity: 1;
+                            -webkit-transform: translateZ(0);
+                            transform: translateZ(0)
+                        }
+                    }
+                    
+                    @keyframes rollIn {
+                        0% {
+                            opacity: 0;
+                            -webkit-transform: translate3d(-100%, 0, 0) rotate(-120deg);
+                            transform: translate3d(-100%, 0, 0) rotate(-120deg)
+                        }
+                        to {
+                            opacity: 1;
+                            -webkit-transform: translateZ(0);
+                            transform: translateZ(0)
+                        }
+                    }
+                    
+                    .animate__rollIn_my {
+                        -webkit-animation-name: rollIn;
+                        animation-name: rollIn;
+                        animation-duration: 0.5s;
+                    }
+                    
+                    .side_icon {
+                        z-index: 10;
+                    }
+                    /* Ensure the sidebar sticks in browsers that may not have Tailwind utilities applied yet */
+                    
+                    .sidebar-sticky {
+                        position: -webkit-sticky;
+                        position: sticky;
+                        top: 80px;
+                        /*adjustifyouwantthestickyoffset*/
+                        align-self: flex-start;
+                        /*makethestickywrapperafixedcolumnsotogglinginnerpanelsdoesn'tchangetheflexdistributionoftheparent*/
+                        width: 300px;
+                        min-width: 260px;
+                        box-sizing: border-box;
+                        flex: 0 0 300px;
+                        transform: translateX(50px);
+                        -webkit-transform: translateX(50px);
+                        -moz-transform: translateX(50px);
+                        -ms-transform: translateX(50px);
+                        -o-transform: translateX(50px);
+                    }
+                    /* JS-driven fallback when CSS sticky is blocked (e.g. ancestor overflow/transform). */
+                    
+                    .fixed-sidebar {
+                        position: fixed !important;
+                        top: 80px !important;
+                        /* same offset as .sidebar-sticky */
+                        z-index: 80 !important;
+                        will-change: transform, left, top;
+                        /* keep background to avoid transparency artifacts when fixed */
+                        /* background: white; */
+                        /* box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06); */
+                    }
+                    
+                    .a .t-shirt {
+                        height: 100px;
+                    }
+                    /* Prevent the sidebar from shifting horizontally when its panels expand/collapse.
+                                               Give the sidebar a stable width and align its grid items to the start so
+                                               vertical growth doesn't recalculate centering and nudge the layout. */
+                    
+                    .side_articles {
+                        width: 100%;
+                        box-sizing: border-box;
+                        justify-items: start;
+                        /* keep children left-aligned inside the grid */
+                    }
+                    
+                    .first_side_article,
+                    .second_article {
+                        width: 100%;
+                    }
+                    /* Layout stabilizers for the articles row: keep the sidebar fixed-width and
+                                               the main product column flexible so toggling sidebar panels doesn't shift
+                                               horizontal positioning. */
+                    
+                    .articles {
+                        justify-content: flex-start !important;
+                        align-items: flex-start !important;
+                    }
+                    
+                    .main_product {
+                        flex: 1 1 auto;
+                        /* take remaining space */
+                    }
+                    
+                    .day_deal {
+                        animation-name: shadow;
+                        animation-timeline: view();
+                    }
+                    
+                    @keyframes shadow {
+                        0% {
+                            opacity: 0;
+                            transform: translateX(300px);
+                            -webkit-transform: translateX(300px);
+                            -moz-transform: translateX(300px);
+                            -ms-transform: translateX(300px);
+                            -o-transform: translateX(300px);
+                        }
+                        100% {
+                            opacity: 1;
+                            transform: translateX(0px);
+                            -webkit-transform: translateX(0px);
+                            -moz-transform: translateX(0px);
+                            -ms-transform: translateX(0px);
+                            -o-transform: translateX(0px);
+                        }
+                    }
+                    
+                    .products_firts_floor {
+                        animation-name: shadow_2;
+                        animation-timeline: view();
+                    }
+                    
+                    @keyframes shadow_2 {
+                        0% {
+                            transform: translateX(300px);
+                            -webkit-transform: translateX(300px);
+                            -moz-transform: translateX(300px);
+                            -ms-transform: translateX(300px);
+                            -o-transform: translateX(300px);
+                        }
+                        100% {
+                            opacity: 1;
+                            transform: translateX(0px);
+                            -webkit-transform: translateX(0px);
+                            -moz-transform: translateX(0px);
+                            -ms-transform: translateX(0px);
+                            -o-transform: translateX(0px);
+                        }
+                    }
+                    
+                    .second_floor_pro {
+                        animation-name: shadow_2;
+                        animation-timeline: view();
+                    }
+                    
+                    @keyframes shadow_2 {
+                        0% {
+                            transform: translateX(300px);
+                            -webkit-transform: translateX(300px);
+                            -moz-transform: translateX(300px);
+                            -ms-transform: translateX(300px);
+                            -o-transform: translateX(300px);
+                        }
+                        100% {
+                            opacity: 1;
+                            transform: translateX(0px);
+                            -webkit-transform: translateX(0px);
+                            -moz-transform: translateX(0px);
+                            -ms-transform: translateX(0px);
+                            -o-transform: translateX(0px);
+                        }
+                    }
+                    
+                    .third_floor_pro {
+                        animation-name: shadow_2;
+                        animation-timeline: view();
+                    }
+                    
+                    @keyframes shadow_2 {
+                        0% {
+                            transform: translateX(300px);
+                            -webkit-transform: translateX(300px);
+                            -moz-transform: translateX(300px);
+                            -ms-transform: translateX(300px);
+                            -o-transform: translateX(300px);
+                        }
+                        100% {
+                            opacity: 1;
+                            transform: translateX(0px);
+                            -webkit-transform: translateX(0px);
+                            -moz-transform: translateX(0px);
+                            -ms-transform: translateX(0px);
+                            -o-transform: translateX(0px);
+                        }
+                    }
